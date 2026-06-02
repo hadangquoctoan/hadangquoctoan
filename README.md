@@ -16,8 +16,7 @@
 
 ## Featured Projects
 
-- Aegis Sentinel AI: An AI agent for autonomous server management
-- Autonomous Financial Agent: Personal finance and lifestyle management agent
+WILL BE UPDATED SOON
 
 ## Technical Skills
 
