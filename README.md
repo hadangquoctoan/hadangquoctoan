@@ -32,7 +32,9 @@ status:      always building
 
 ```text
 $ ls ./projects
-> coming soon
+chinese-chess-model/
+mindviet.com/
+ai-agent-for-server-management/
 ```
 
 ## activity
