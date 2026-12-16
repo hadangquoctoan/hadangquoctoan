@@ -5,6 +5,7 @@
 </p>
 
 ## 01 &nbsp;`whoami`
+
 <sub>// about me</sub>
 
 ```yaml
@@ -19,18 +20,19 @@ status:      always building
 ```
 
 ## 02 &nbsp;`stack`
+
 <sub>// tools & technologies</sub>
 
-| Category           | Tools                                                                 |
-| ------------------ | --------------------------------------------------------------------- |
-| Languages          | `C++` `Python` `JavaScript` `TypeScript` `Java` `HTML` `CSS`          |
-| AI                 | `LLM` `LangChain` `RAG` `NLP`                                         |
-| Backend            | `FastAPI`                                                             |
-| DevOps             | `AWS` `Docker` `MinIO` `Git`                                          |
-| Operating Systems  | `Linux` `Ubuntu` `Windows`                                            |
-| IDEs               | `Visual Studio Code` `Antigravity` `Cursor`                           |
+| Category          | Tools                                             |
+| ----------------- | ------------------------------------------------- |
+| AI                | `LLM` `LangChain` `RAG` `NLP`             |
+| Backend           | `FastAPI`                                       |
+| DevOps            | `AWS` `Docker` `MinIO` `Git`              |
+| Operating Systems | `Linux` `Ubuntu` `Windows`                  |
+| IDEs              | `Visual Studio Code` `Antigravity` `Cursor` |
 
 ## 03 &nbsp;`projects`
+
 <sub>// things I have built</sub>
 
 ```text
@@ -41,6 +43,7 @@ ai-agent-for-server-management/
 ```
 
 ## 04 &nbsp;`activity`
+
 <sub>// contribution graph</sub>
 
 <p align="center">
