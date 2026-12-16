@@ -4,7 +4,8 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=800&color=8B949E&center=true&vCenter=true&width=700&lines=%3E+AI+Engineer+Student+%40+FPT+University;%3E+Building+AI+Agents+%26+LLM+Applications;%3E+LangChain+%C2%B7+RAG+%C2%B7+NLP" alt="Typing SVG" />
 </p>
 
-## whoami
+## 01 &nbsp;`whoami`
+<sub>// about me</sub>
 
 ```yaml
 name:        Toan
@@ -17,7 +18,8 @@ languages:
 status:      always building
 ```
 
-## stack
+## 02 &nbsp;`stack`
+<sub>// tools & technologies</sub>
 
 | Category           | Tools                                                                 |
 | ------------------ | --------------------------------------------------------------------- |
@@ -28,7 +30,8 @@ status:      always building
 | Operating Systems  | `Linux` `Ubuntu` `Windows`                                            |
 | IDEs               | `Visual Studio Code` `Antigravity` `Cursor`                           |
 
-## projects
+## 03 &nbsp;`projects`
+<sub>// things I have built</sub>
 
 ```text
 $ ls ./projects
@@ -37,7 +40,8 @@ mindviet.com/
 ai-agent-for-server-management/
 ```
 
-## activity
+## 04 &nbsp;`activity`
+<sub>// contribution graph</sub>
 
 <p align="center">
   <picture>
