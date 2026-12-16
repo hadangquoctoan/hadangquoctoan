@@ -23,13 +23,14 @@ status:      always building
 
 <sub>// tools & technologies</sub>
 
-| Category          | Tools                                             |
-| ----------------- | ------------------------------------------------- |
-| AI                | `LLM` `LangChain` `RAG` `NLP`             |
-| Backend           | `FastAPI`                                       |
-| DevOps            | `AWS` `Docker` `MinIO` `Git`              |
-| Operating Systems | `Linux` `Ubuntu` `Windows`                  |
-| IDEs              | `Visual Studio Code` `Antigravity` `Cursor` |
+| Category          | Tools                                                        |
+| ----------------- | ------------------------------------------------------------ |
+| Languages         | `C++` `Python` `JavaScript` `TypeScript` `Java` `HTML` `CSS` |
+| AI                | `LLM` `LangChain` `RAG` `NLP`                                |
+| Backend           | `FastAPI`                                                    |
+| DevOps            | `AWS` `Docker` `MinIO` `Git`                                 |
+| Operating Systems | `Linux` `Ubuntu` `Windows`                                   |
+| IDEs              | `Visual Studio Code` `Antigravity` `Cursor`                  |
 
 ## 03 &nbsp;`projects`
 
